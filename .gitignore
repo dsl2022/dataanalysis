@@ -2,3 +2,5 @@
 .Rhistory
 .cache/
 .Rproj.user/
+config.bat
+node_modules
